@@ -51,19 +51,20 @@ items:
         booktitle={Forty-first International Conference on Machine Learning},
         year={2024}
       }
-  - title: Towards generalizable particle picking in Cryo-EM images by leveraging
-      Masked AutoEncoders
-    authors: Andreas Zamanos, Panagiotis Koromilas, Giorgos Bouritsas, Panagiotis L
+  - title: Self-supervised learning for generalizable particle picking in cryo-EM
+      micrographs
+    authors: Andreas Zamanos, Panagiotis Koromilas, Giorgos Bouritsas, Panagiotis L.
       Kastritis, Yannis Panagakis
-    venue: Cell reports methods, ICML'24 AccMLBio Workshop
-    link: https://openreview.net/pdf?id=0gOL4G02CG
+    venue: Cell Reports Methods 2025, ICML'24 AccMLBio Workshop
+    link: https://doi.org/10.1016/j.crmeth.2025.101089
     bibtex: >-
       @article{zamanos2025self,
         title={Self-supervised learning for generalizable particle picking in cryo-EM micrographs},
         author={Zamanos, Andreas and Koromilas, Panagiotis and Bouritsas, Giorgos and Kastritis, Panagiotis L and Panagakis, Yannis},
-        journal={Cell reports methods},
+        journal={Cell Reports Methods},
         volume={5},
         number={7},
+        pages={101089},
         year={2025},
         publisher={Elsevier}
       }

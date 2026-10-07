@@ -1,9 +1,9 @@
 ---
 title: Giorgos Bouritsas
 ---
-I am a machine learning scientist, a postdoctoral fellow and an adjunct lecturer at the
+I am a machine learning scientist, a principal investigator (H.F.R.I. project ARCHNETS) and an adjunct lecturer at the
 <a href="https://www.di.uoa.gr/en" target="_blank">Department of Informatics, University of Athens</a> and at the <a href="https://archimedesai.gr/en/" target="_blank">Archimedes AI unit/Athena RC</a>.
-Additionally, I am a founding member of
+Additionally, I am a founding member & director of
 <a href="https://visiblemachines.gr/" target="_blank">Visible Machines</a>,
 an Athens-based non-profit organisation that researches and informs on the social dimensions of Artificial Intelligence.
 

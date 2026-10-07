@@ -1,6 +1,18 @@
 items:
+  - date: Oct 2026
+    text: '📢 <a href="https://eclass.uoa.gr/courses/DI443/" target="_blank">Machine
+      Learning</a> (MSc in DSIT, UoA) starts again this Fall on <strong>Wed, Oct 7th, 2026</strong>.
+      I also plan to supervise new MSc theses on trustworthy AI and mechanistic
+      interpretability / weight space learning. <a href="mailto:g.bouritsas@athenarc.gr">Get
+      in touch</a> if interested.'
+  - date: July 2026
+    text: 'Our workshop proposal on <a href="https://artifactsasdata.org/"
+      target="_blank"><i>Neural Network Artifacts as a New Data Modality</i></a>
+      got accepted at NeurIPS 2026 (📍 <a
+      href="https://maps.google.com/?q=Palais+des+Congr%C3%A8s+de+Paris"
+      target="_blank">Palais des Congrès, Paris</a>, 📅 13 December 2026).'
   - date: May 2026
-    text: 'New paper:  <a href="https://arxiv.org/abs/2512.08724"
+    text: '📄 New paper: <a href="https://arxiv.org/abs/2512.08724"
       target="_blank"><i> Exposing Hidden Biases in Text-to-Image Models via Automated Prompt Search
       </i></a> (<strong
       class="news_venue">ICML 2026</strong>).'
@@ -16,18 +28,18 @@ items:
     text: <strong><a href="https://visiblemachines.gr/" target="_blank">Visible
       Machines</a></strong>, our non-profit organisation has been launched.
   - date: Mar 2025
-    text: Weight space learning workshop <a
+    text: 📢 Weight space learning workshop <a
       href="https://weight-space-learning.github.io/papers"
       target="_blank">accepted papers</a> announced.
   - date: Dec 2024
     text: Our workshop proposal on <i>Neural Network Weights as a New Data
       Modality</i> got accepted at ICLR 2025 (Singapore, 27 April 2025).
   - date: Sep 2024
-    text: 'New paper:  <a href="https://openreview.net/pdf?id=8Fxqn1tZM1"
+    text: '📄 New paper: <a href="https://openreview.net/pdf?id=8Fxqn1tZM1"
       target="_blank"><i>Scale Equivariant Graph Metanetworks</i></a> (<strong
       class="news_venue">NeurIPS 2024</strong>, <strong>oral</strong>).'
   - date: Apr 2024
-    text: 'New paper:  <a href="https://openreview.net/pdf?id=SvvvB5t5EW"
+    text: '📄 New paper: <a href="https://openreview.net/pdf?id=SvvvB5t5EW"
       target="_blank"><i>Bridging Mini-Batch and Asymptotic Analysis in
       Contrastive Learning: From InfoNCE to Kernel-Based Losses</i></a> (<strong
       class="news_venue">ICML 2024</strong>).'
