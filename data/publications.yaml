@@ -1,10 +1,27 @@
 items:
+  - title: Hierarchical Graph Metanetworks
+    authors: Ioannis Kalogeropoulos, Giorgos Bouritsas, Yannis Panagakis
+    venue: arXiv preprint
+    link: https://arxiv.org/abs/2611.34726
+    bibtex: |
+      @article{kalogeropoulos2026hierarchical,
+        title={Hierarchical Graph Metanetworks},
+        author={Kalogeropoulos, Ioannis and Bouritsas, Giorgos and Panagakis, Yannis},
+        journal={arXiv preprint arXiv:2611.34726},
+        year={2026}
+      }
   - title: "Metanetworks as Regulatory Operators: Learning to Edit for Requirement
       Compliance"
     link: https://arxiv.org/abs/2512.15469
     authors: Ioannis Kalogeropoulos, Giorgos Bouritsas, Yannis Panagakis
     venue: ICLR'26 AFAA Workshop
-    bibtex: ""
+    bibtex: |
+      @inproceedings{kalogeropoulos2026metanetworks,
+        title={Metanetworks as Regulatory Operators: Learning to Edit for Requirement Compliance},
+        author={Kalogeropoulos, Ioannis and Bouritsas, Giorgos and Panagakis, Yannis},
+        booktitle={ICLR 2026 Workshop on AFAA},
+        year={2026}
+      }
   - title: Exposing Hidden Biases in Text-to-Image Models via Automated Prompt Search
     authors: Manos Plitsis, Giorgos Bouritsas, Vassilis Katsouros, Yannis Panagakis
     venue: International Conference on Machine Learning 2026

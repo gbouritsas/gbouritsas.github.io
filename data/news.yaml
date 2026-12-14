@@ -1,5 +1,10 @@
 items:
   - date: Dec 2026
+    text: 'I will be joining the <a href="https://www.ilsp.gr/en/" target="_blank">Institute
+      for Language and Speech Processing (ILSP), Athena RC</a> as a tenure-track associate
+      researcher (assistant professor equivalent) in <i>Explainable, Trustworthy and Fair
+      AI: Bias and Evaluation of Large Language and Multimodal Models</i>.'
+  - date: Dec 2026
     text: 'Our NeurIPS 2026 workshop on <a href="https://artifactsasdata.org/"
       target="_blank"><i>Neural Network Artifacts as a New Data Modality</i></a> has
       concluded. Many thanks to our speakers, panelists, authors, reviewers, fellow
