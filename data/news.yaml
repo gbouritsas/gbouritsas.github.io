@@ -1,4 +1,11 @@
 items:
+  - date: Dec 2026
+    text: 'Our NeurIPS 2026 workshop on <a href="https://artifactsasdata.org/"
+      target="_blank"><i>Neural Network Artifacts as a New Data Modality</i></a> has
+      concluded! Many thanks to our speakers, panelists, authors, reviewers, fellow
+      organisers and everyone who joined us in Paris and online. The slides from the
+      opening and closing remarks are <a href="/files/neurips26-neural-artifacts-remarks.pdf"
+      target="_blank">here</a>.'
   - date: Oct 2026
     text: '📢 <a href="https://eclass.uoa.gr/courses/DI443/" target="_blank">Machine
       Learning</a> (MSc in DSIT, UoA) starts again this Fall on <strong>Wed, Oct 7th, 2026</strong>.
