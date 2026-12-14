@@ -7,13 +7,13 @@
         <span class="navbar-toggler-icon"></span>
       </button>
       <a class="navbar-brand me-auto order-0 fancy-button" href="#" id="name-item">
-        <span id="name-text">{{ .Site.Data.profile.name }}</span>
+        <span id="name-text">{{ hugo.Data.profile.name }}</span>
       </a>
       <div class="collapse navbar-collapse" id="navbarTogglerDemo03">
         <ul class="navbar-nav ms-auto mt-2 mt-lg-0 order-1">
           <li class="nav-item"><a class="nav-link fancy-button" href="#">Home</a></li>
           <li class="nav-item"><a class="nav-link fancy-button" href="#publications_section">Publications</a></li>
-          {{ range .Site.Data.sections.items }}
+          {{ range hugo.Data.sections.items }}
           <li class="nav-item">
             <a class="nav-link fancy-button" href="#{{ .id }}">{{ .nav_label }}</a>
           </li>

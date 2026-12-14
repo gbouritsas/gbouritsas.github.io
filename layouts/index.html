@@ -1,5 +1,5 @@
 {{ define "main" }}
-{{ $profile := .Site.Data.profile }}
+{{ $profile := hugo.Data.profile }}
 <div class="card col-11 mx-auto" id="main">
   <div class="row pt-1 m-1">
 
@@ -40,7 +40,7 @@
         <!-- ── Research interests ── -->
         <div class="row" id="research-interests">
           <p style="font-weight:bold">Scientific interests</p>
-          {{ range .Site.Data.interests.columns }}
+          {{ range hugo.Data.interests.columns }}
           <div class="col">
             <ul>
               {{ range . }}<li>{{ . }}</li>{{ end }}
@@ -54,7 +54,7 @@
           <span class="news-title">News:</span>
           <div class="expandable-list">
             <ul>
-              {{ range .Site.Data.news.items }}
+              {{ range hugo.Data.news.items }}
               <li>
                 <span class="news-date">{{ .date }}</span>
                 <span class="news-entry">{{ .text | markdownify }}</span>
@@ -71,7 +71,7 @@
     <div class="row content-header" id="publications_section">
       <div class="col pr-0"><p>Selected Publications</p></div>
     </div>
-    {{ range .Site.Data.publications.items }}
+    {{ range hugo.Data.publications.items }}
     <div class="row content-summary pt-4 pb-2">
       <div class="col-xs col-sm-9 my-pub">
         <p class="publication-title">{{ .title }}</p>
@@ -99,7 +99,7 @@
     {{ end }}
 
     <!-- ── Dynamic sections (teaching, AI & Society, service, contact, + any new ones) ── -->
-    {{ range .Site.Data.sections.items }}
+    {{ range hugo.Data.sections.items }}
     <div class="row content-header" id="{{ .id }}">
       <div class="col pr-0"><p>{{ .title }}</p></div>
     </div>
